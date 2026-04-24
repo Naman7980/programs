@@ -11,7 +11,7 @@ int main()
 
     printf("enter the third value\n");
     scanf("%d",&c);
-
+    //this is the main logic in this program
     d=a;
     a=b;
     b=c;
